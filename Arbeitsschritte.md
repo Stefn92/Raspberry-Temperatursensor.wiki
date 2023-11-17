@@ -6,4 +6,9 @@
 4. Raspberry PI verkabeln nach dem Bild aus der Vorlage
 5. Per SSH Zugang zum Raspberry bekommen
 6. Kabel und Widerstände mit dem Raspberry und Temperatursensor verbinden
+7. Betriebssystem aktualisiert
+8. Statische IP-Adresse festgelegt: https://www.ionos.de/digitalguide/server/konfiguration/raspberry-pi-mit-fester-ip-adresse-versehen/
+9. Benutzerprofile für jeden erstellt
+10. Erforderliche Software heruntergeladen und installiert(Python, Mosquitto, Node-Red, InfluxDB, Grafana)
+
 
