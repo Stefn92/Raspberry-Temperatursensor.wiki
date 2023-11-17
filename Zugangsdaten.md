@@ -1,6 +1,6 @@
 Name: Rasp11
 
-Hostnamne: raspberry-asln
+Hostnamne: rasperry-asln
 
 Benutzername: admin-rasp
 Kennwort: adminadmin
