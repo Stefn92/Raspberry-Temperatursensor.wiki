@@ -4,3 +4,5 @@ Hostnamne: raspberry-asln
 
 Benutzername: admin-rasp
 Kennwort: adminadmin
+
+IP: 10.119.0.119
