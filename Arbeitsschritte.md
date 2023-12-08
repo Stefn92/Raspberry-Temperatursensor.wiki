@@ -17,7 +17,7 @@
 1. Python-GUI angefangen zu programmieren
 
 ## **07.12.2023**
-1. NodeRed installiert
+1. Node-Red installiert
 2. InfluxDB installiert
 3. 1-Wire aktiviert
 4. Berechtigungen vergeben
