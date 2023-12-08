@@ -19,7 +19,7 @@
 ## **07.12.2023**
 1. NodeRed installiert
 2. InfluxDB installiert
-3. OneWire aktiviert
+3. 1-Wire aktiviert
 4. Berechtigungen vergeben
 5. Konfiguration von InfluxDB
 6. Graphen zum Python-Skript hinzugefügt
