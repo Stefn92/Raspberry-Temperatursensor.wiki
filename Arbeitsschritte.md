@@ -23,6 +23,12 @@
 4. Berechtigungen vergeben
 5. Konfiguration von InfluxDB
 6. Graphen zum Python-Skript hinzugefügt
+7. Grafana installiert
+
+**08.12.2023**
+1. PostgreSQL Datenbank erstellt
+2. Benutzer für die Datenbank erstellt
+3. Rechte zugewiesen
 
 
 
