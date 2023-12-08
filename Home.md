@@ -1,4 +1,4 @@
-# Welcome to the Raspberry-Temperatursensor wiki! :)
+# Welcome to the Raspberry-Temperatursensor Wiki! :)
 
 ## Autoren
 * Steffen Schneider (@Stefn92)
