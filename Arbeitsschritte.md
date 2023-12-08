@@ -29,6 +29,7 @@
 1. PostgreSQL Datenbank erstellt
 2. Benutzer für die Datenbank erstellt
 3. Rechte zugewiesen
+4. PostgreSQL-Nodes in Node-Red hinzufügen
 
 
 
