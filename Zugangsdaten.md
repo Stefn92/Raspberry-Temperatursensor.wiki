@@ -14,3 +14,6 @@
 
 * **Datenbankbenutzer:** adminDB
 * **Datenbankpasswort:** AdmindbAdmindb
+
+* **Mosquittobenutzer:** MosquittoAdmin
+* **Mosquittopasswort:** AdminMosquitto
