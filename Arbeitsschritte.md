@@ -30,6 +30,8 @@
 2. Benutzer für die Datenbank erstellt
 3. Rechte zugewiesen
 4. PostgreSQL-Nodes in Node-Red hinzugefügt
+5. Readme.md und Wiki bearbeitet
+6. SQL-Query-Nodes versucht zu installieren (Erfolglos)
 
 
 
