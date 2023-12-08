@@ -16,9 +16,9 @@
 * **Kennwort:** steffen123
 
 ## Datenbank
-* **Datenbankbenutzer:** adminDB
-* **Datenbankpasswort:** AdmindbAdmindb
+* **Benutzer:** adminDB
+* **Passwort:** AdmindbAdmindb
 
 ## Mosquitto
-* **Mosquittobenutzer:** MosquittoAdmin
-* **Mosquittopasswort:** AdminMosquitto
+* **Benutzer:** MosquittoAdmin
+* **Passwort:** AdminMosquitto
