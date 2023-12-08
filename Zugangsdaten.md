@@ -11,11 +11,12 @@
 
 * **IP:** 10.119.185.30
 
-## Raspberry PI Benutzer
+## Raspberry PI-Benutzer
 * **Benutzer:** steffen
 * **Kennwort:** steffen123
 
-## Datenbank
+## PostgreSQL-Datenbank
+* ** Datenbankname:** temperatursensor
 * **Benutzer:** adminDB
 * **Passwort:** AdmindbAdmindb
 
