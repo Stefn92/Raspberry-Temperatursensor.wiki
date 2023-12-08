@@ -11,3 +11,6 @@
 
 * **Benutzer:** steffen
 * **Kennwort:** steffen123
+
+* **Datenbankbenutzer:** adminDB
+* **Datenbankpasswort:** AdmindbAdmindb
