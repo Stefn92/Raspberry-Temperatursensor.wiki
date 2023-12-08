@@ -16,7 +16,7 @@
 * **Kennwort:** steffen123
 
 ## PostgreSQL-Datenbank
-* ** Datenbankname:** temperatursensor
+* **Datenbankname:** temperatursensor
 * **Benutzer:** adminDB
 * **Passwort:** AdmindbAdmindb
 
