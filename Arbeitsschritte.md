@@ -1,11 +1,11 @@
 # Durchgeführte Arbeitsschritte
 
-**16.11.2023**
+## **16.11.2023**
 1. Raspberry PI Imager installiert
 2. Einstellungen für das Betriebssystem vorgenommen
 3. Image auf die SD-Karte geschrieben
 
-**17.11.2023**
+## **17.11.2023**
 1. Raspberry PI verkabeln nach dem Bild aus der Vorlage
 1. Per SSH Zugang zum Raspberry bekommen
 1. Kabel und Widerstände mit dem Raspberry und Temperatursensor verbinden
@@ -16,7 +16,7 @@
 1. Raspberry muss neu aufgesetzt werden, da nichts mehr funktioniert
 1. Python-GUI angefangen zu programmieren
 
-**07.12.2023**
+## **07.12.2023**
 1. NodeRed installiert
 2. InfluxDB installiert
 3. OneWire aktiviert
@@ -25,7 +25,7 @@
 6. Graphen zum Python-Skript hinzugefügt
 7. Grafana installiert
 
-**08.12.2023**
+## **08.12.2023**
 1. PostgreSQL Datenbank erstellt
 2. Benutzer für die Datenbank erstellt
 3. Rechte zugewiesen
