@@ -9,7 +9,7 @@
 * **Benutzername:** admin-rasp
 * **Kennwort:** adminadmin
 
-* **IP:** 10.119.185.30
+* **IP-Adresse:** 10.119.185.30
 
 ## Raspberry PI-Benutzer
 * **Benutzer:** steffen
@@ -23,3 +23,6 @@
 ## Mosquitto
 * **Benutzer:** MosquittoAdmin
 * **Passwort:** AdminMosquitto
+
+## Node-Red
+* **IP-Adresse:* 10.119.0.123:1880
