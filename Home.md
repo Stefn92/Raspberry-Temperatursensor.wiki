@@ -1,3 +1,3 @@
 Welcome to the Raspberry-Temperatursensor wiki!
-[Arbeitsschritte]
+[[Arbeitsschritte]]
 [Zugangsdaten]
