@@ -32,6 +32,7 @@
 * PostgreSQL-Nodes in Node-Red hinzugefügt
 * Readme.md und Wiki bearbeitet
 * SQL-Query-Nodes versucht zu installieren (Erfolglos)
+* XRDP für einfache Fernwartung konfiguriert
 
 ## **11.01.2023**
 * Grafana konfiguriert
