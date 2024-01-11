@@ -34,7 +34,7 @@
 * SQL-Query-Nodes versucht zu installieren (Erfolglos)
 * Xrdp für einfache Fernwartung konfiguriert
 
-## **11.01.2023**
+## **11.01.2024**
 * Grafana konfiguriert
 * Tabelle in der Datenbank erstellt
 * Flow in Node-Red erstellt
