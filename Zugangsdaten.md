@@ -7,7 +7,7 @@
 * **Hostname:** rasperry-asln
 
 * **Benutzername:** admin-rasp
-* **Kennwort:** adminadmin
+* **Kennwort:** AdminAdmin
 
 * **IP-Adresse:** 10.119.185.30
 
