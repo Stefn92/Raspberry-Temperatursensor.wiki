@@ -33,5 +33,10 @@
 * Readme.md und Wiki bearbeitet
 * SQL-Query-Nodes versucht zu installieren (Erfolglos)
 
+## **11.01.2023**
+* Grafana konfiguriert
+* Tabelle in der Datenbank erstellt
+* Flow in Node-Red erstellt
+
 
 
