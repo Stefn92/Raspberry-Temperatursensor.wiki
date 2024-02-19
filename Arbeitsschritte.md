@@ -40,6 +40,5 @@
 * Flow in Node-Red erstellt
 
 ## **19.02.2024**
-
-
-
+* Grafana neuinstalliert
+* Node-Red Flow überarbeitet
