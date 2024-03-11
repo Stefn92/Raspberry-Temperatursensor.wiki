@@ -44,4 +44,6 @@
 * Node-Red Flow überarbeitet
 
 ## **11.03.2024**
+* Wechsel von PostgreSQL auf InfluxDB
+* Neuinstallieren von InfluxDB
 
