@@ -42,3 +42,6 @@
 ## **19.02.2024**
 * Grafana neuinstalliert
 * Node-Red Flow überarbeitet
+
+## **11.03.2024**
+
