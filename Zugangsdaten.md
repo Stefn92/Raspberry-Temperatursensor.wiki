@@ -16,9 +16,9 @@
 * **Kennwort:** steffen123
 
 ## PostgreSQL-Datenbank
-* **Datenbankname:** temperatursensor
-* **Benutzer:** adminDB
-* **Passwort:** AdmindbAdmindb
+* **Datenbankname:** tempsens
+* **Benutzer:** postgres
+* **Passwort:** AdminAdmin
 
 ## Mosquitto
 * **Benutzer:** MosquittoAdmin
