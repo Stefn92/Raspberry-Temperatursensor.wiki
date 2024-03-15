@@ -25,7 +25,7 @@
 * **Passwort:** AdminMosquitto
 
 ## Node-Red
-* **IP-Adresse:** 10.119.0.123:1880
+* **IP-Adresse:** 10.119.0.132:1880
 
 ## Grafana
 * **Benutzer:** admin
