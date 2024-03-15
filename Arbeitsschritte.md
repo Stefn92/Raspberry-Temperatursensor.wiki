@@ -47,3 +47,6 @@
 * Wechsel von PostgreSQL auf InfluxDB
 * Neuinstallieren von InfluxDB
 
+## **15.03.2024**
+* Python Skript erstellt
+
